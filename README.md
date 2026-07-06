@@ -24,4 +24,4 @@ Objetivo: `earl-grey.protocol418.com`.
 
 ## Spec
 
-Ver `docs/` en la raíz del proyecto padre (`Clases/earl-grey-deck/.superpowers/sdd/`) para el plan y las specs de esta clase.
+Spec y plan: en el proyecto padre — docs/superpowers/specs/2026-07-07-clase-earl-grey-deck-design.md y docs/superpowers/plans/2026-07-07-earl-grey-deck.md (no versionados en este repo).

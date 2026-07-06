@@ -30,12 +30,8 @@
   transition: background 500ms ease, opacity 500ms ease;
 }
 
-.tint[data-slide="web"]      { background: radial-gradient(ellipse at center, rgba(60, 100, 160, 0.12), transparent 60%); }
-.tint[data-slide="app"]      { background: transparent; }
-.tint[data-slide="vscode"]   { background: radial-gradient(ellipse at center, rgba(234, 90, 31, 0.08), transparent 60%); }
-.tint[data-slide="terminal"] { background: radial-gradient(ellipse at center, rgba(38, 162, 105, 0.10), transparent 70%); }
-.tint[data-slide="herramientas"] { background: radial-gradient(ellipse at center, rgba(234, 90, 31, 0.06), transparent 65%); }
-.tint[data-slide="intro"], .tint[data-slide="extender"], .tint[data-slide="comparativa"], .tint[data-slide="cierre"] { background: transparent; }
+/* Tintes por slide retirados (ids de Chai). Si el deck Earl Grey quiere tintes por acto, añadirlos aquí. */
+.tint[data-slide="cierre"] { background: transparent; }
 
 @media (prefers-reduced-motion: reduce) {
   .lines { animation: none; opacity: 0.06; }
