@@ -1,0 +1,6 @@
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--fs-eyebrow);
+  color: var(--color-accent);
+  letter-spacing: var(--tracking-eyebrow);
+}

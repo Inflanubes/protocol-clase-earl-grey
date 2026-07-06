@@ -1,0 +1,21 @@
+.staged {
+  opacity: 0;
+  transform: translateY(12px);
+  animation: stagedIn 480ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation-delay: calc(var(--step) * 350ms);
+}
+
+@keyframes stagedIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .staged {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
