@@ -1,6 +1,5 @@
 import { SlideShell } from '@/components/deck/SlideShell';
 import { Staged } from '@/components/deck/Staged';
-import { ActoLabel } from '@/components/deck/ActoLabel';
 import { slideByUrl } from '@/lib/slides';
 import slideStyles from '@/components/deck/slide.module.css';
 import styles from './url.module.css';
@@ -36,7 +35,6 @@ export default function Page() {
   const slide = slideByUrl('/url')!;
   return (
     <SlideShell framing={slide.framing}>
-      <ActoLabel>ACTO II · HTTP: EL IDIOMA</ActoLabel>
       <Staged step={0}>
         <h1 className={slideStyles.title}>La URL, por dentro.</h1>
       </Staged>

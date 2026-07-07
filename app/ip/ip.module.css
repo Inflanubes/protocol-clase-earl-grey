@@ -75,6 +75,7 @@
 .traveler {
   fill: var(--color-accent);
   offset-path: path('M60,75 L270,75 L480,75 L690,75 L900,75');
+  transform-box: view-box;
   offset-rotate: 0deg;
   animation: travel 3.6s linear infinite;
 }
