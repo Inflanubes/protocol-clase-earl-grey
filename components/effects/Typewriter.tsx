@@ -22,17 +22,9 @@ export function Typewriter({
   onComplete,
 }: Props) {
   const [shown, setShown] = useState('');
-  const reduced =
-    typeof window !== 'undefined' &&
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Sin check reduced-motion a propósito: el Chrome de la presentadora lo reporta mal — ver STATE.md (caveat Chai)
 
   useEffect(() => {
-    if (reduced) {
-      setShown(text);
-      onComplete?.();
-      return;
-    }
-
     let cancelled = false;
     let timeoutId: ReturnType<typeof setTimeout> | null = null;
 
@@ -61,7 +53,7 @@ export function Typewriter({
       cancelled = true;
       if (timeoutId) clearTimeout(timeoutId);
     };
-  }, [text, speedMs, startDelayMs, loop, loopPauseMs, reduced, onComplete]);
+  }, [text, speedMs, startDelayMs, loop, loopPauseMs, onComplete]);
 
   return <span className={className}>{shown}</span>;
 }

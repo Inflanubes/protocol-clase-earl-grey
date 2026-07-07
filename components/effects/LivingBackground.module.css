@@ -33,6 +33,4 @@
 /* Tintes por slide retirados (ids de Chai). Si el deck Earl Grey quiere tintes por acto, añadirlos aquí. */
 .tint[data-slide="cierre"] { background: transparent; }
 
-@media (prefers-reduced-motion: reduce) {
-  .lines { animation: none; opacity: 0.06; }
-}
+/* Sin bloque reduced-motion a propósito: el Chrome de la presentadora lo reporta mal — ver STATE.md (caveat Chai) */
