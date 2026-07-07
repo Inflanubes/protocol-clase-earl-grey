@@ -7,7 +7,9 @@ import styles from './checklist.module.css';
 const ROWS = [
   '1. alquilas el nombre  (dominio)................ [OK]',
   '2. alquilas el ordenador  (hosting)............. [OK]',
-  '3. los conectas en la agenda  (DNS)............. [OK]',
+  '3. subes tu web al ordenador  (deploy).......... [OK]',
+  '4. los conectas en la agenda  (DNS)............. [OK]',
+  '5. el candado te lo regalan  (HTTPS)............ [OK]',
 ];
 
 export default function Page() {
@@ -29,8 +31,8 @@ export default function Page() {
       </Staged>
       <Staged step={2}>
         <p className={slideStyles.note}>
-          Tres alquileres, tres recibos, cero magia. Lo que te confundía era que nadie te
-          dibujaba las cajas.
+          Dos alquileres, un botón de subir y una agenda. Lo que te confundía era que nadie
+          te dibujaba las cajas.
         </p>
       </Staged>
     </SlideShell>

@@ -1,0 +1,62 @@
+.urlLine {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  row-gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: clamp(1rem, 2.1vw, 2rem);
+  line-height: 1.3;
+}
+
+.seg {
+  white-space: nowrap;
+}
+
+.segProtocolo {
+  color: var(--color-text-muted);
+  font-weight: 400;
+  opacity: 0.65;
+}
+
+.segDominio {
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.segRuta {
+  color: var(--color-text-muted);
+  font-weight: 400;
+  text-decoration: underline;
+  text-decoration-color: var(--color-border);
+  text-underline-offset: 4px;
+}
+
+.segQuery {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.labels {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--space-8);
+  row-gap: var(--space-2);
+}
+
+.labelItem {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.labelTag {
+  font-weight: 700;
+  letter-spacing: var(--tracking-uppercase);
+}
+
+@media (max-width: 720px) {
+  .labelItem {
+    white-space: normal;
+  }
+}
