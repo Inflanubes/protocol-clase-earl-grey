@@ -64,7 +64,19 @@ async function foldPass(browser, vp, { failOnOverflow }) {
           return el.scrollTop > 0;
         });
         if (scrolled) {
-          notes.push(`${u}: +${over}px @${vp.w}x${vp.h} (OK — data-scrollable scrollea, scrollTop>0)`);
+          const titleReachable = await page.evaluate(() => {
+            const el = document.querySelector('[data-scrollable="true"]');
+            if (!el) return false;
+            el.scrollTop = 0;
+            const first = el.firstElementChild;
+            if (!first) return false;
+            return first.getBoundingClientRect().top >= 0;
+          });
+          if (titleReachable) {
+            notes.push(`${u}: +${over}px @${vp.w}x${vp.h} (OK — data-scrollable scrollea, scrollTop>0, título alcanzable en scrollTop=0)`);
+          } else {
+            bad.push(`${u}: +${over}px @${vp.w}x${vp.h} (scrollea pero el título queda fuera de vista en scrollTop=0)`);
+          }
         } else {
           bad.push(`${u}: +${over}px @${vp.w}x${vp.h} (no scrollea)`);
         }

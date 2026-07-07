@@ -43,7 +43,11 @@
   .body {
     max-height: 100dvh;
     overflow-y: auto;
+    justify-content: flex-start;
   }
+
+  .body > :first-child { margin-top: auto; }
+  .body > :last-child { margin-bottom: auto; }
 }
 
 @media (max-width: 600px) {

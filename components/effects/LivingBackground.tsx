@@ -1,15 +1,9 @@
 'use client';
 
-import { usePathname } from 'next/navigation';
-import { slideByUrl } from '@/lib/slides';
 import styles from './LivingBackground.module.css';
 
 // VARIANTE C — la red: glow + constelación tenue de nodos conectados.
 export function LivingBackground() {
-  const pathname = usePathname();
-  const slide = slideByUrl(pathname);
-  const slideId = slide?.id ?? 'portada';
-
   return (
     <div className={styles.bg} aria-hidden="true">
       <div className={styles.glow} />
@@ -30,7 +24,6 @@ export function LivingBackground() {
         <circle cx="160" cy="600" r="2" />
         <circle cx="900" cy="640" r="2.5" />
       </svg>
-      <div className={styles.tint} data-slide={slideId} />
     </div>
   );
 }
