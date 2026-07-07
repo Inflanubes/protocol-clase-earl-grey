@@ -1,0 +1,23 @@
+.punchStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.punchAccent {
+  color: var(--color-accent);
+}
+
+.alertChip {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--alert-bg);
+  color: var(--alert-text);
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: 1.4;
+}
