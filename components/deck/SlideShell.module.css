@@ -39,6 +39,13 @@
 
 /* Sin bloque reduced-motion a propósito: el Chrome de la presentadora lo reporta mal — ver STATE.md (caveat Chai) */
 
+@media (max-width: 720px) {
+  .body {
+    max-height: 100dvh;
+    overflow-y: auto;
+  }
+}
+
 @media (max-width: 600px) {
   .shell {
     padding: var(--space-6) var(--space-4);
