@@ -41,11 +41,10 @@
   to { stroke-dashoffset: 0; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .dot, .line {
-    animation: none;
-    opacity: 1;
-    stroke-dashoffset: 0;
-    transform: none;
-  }
+/* Sin bloque reduced-motion a propósito: el Chrome de la presentadora lo reporta mal — ver STATE.md (caveat Chai) */
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
 }

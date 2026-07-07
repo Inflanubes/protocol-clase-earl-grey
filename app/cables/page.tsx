@@ -2,7 +2,7 @@ import type { CSSProperties } from 'react';
 import { SlideShell } from '@/components/deck/SlideShell';
 import { Staged } from '@/components/deck/Staged';
 import { ActoLabel } from '@/components/deck/ActoLabel';
-import { DRow, DChip } from '@/components/diagram/Diagram';
+import { DChip } from '@/components/diagram/Diagram';
 import { slideByUrl } from '@/lib/slides';
 import slideStyles from '@/components/deck/slide.module.css';
 import styles from './cables.module.css';
@@ -80,10 +80,10 @@ export default function Page() {
         </div>
       </Staged>
       <Staged step={3}>
-        <DRow>
+        <div className={styles.chips}>
           <DChip tone="accent">⚠ BREACH 002 — esto ya lo rompimos</DChip>
           <DChip tone="muted">protocol418.com/breach</DChip>
-        </DRow>
+        </div>
       </Staged>
     </SlideShell>
   );

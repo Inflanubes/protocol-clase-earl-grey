@@ -19,7 +19,7 @@ export const SLIDES: readonly Slide[] = [
   { id: 'isp',       url: '/isp',        position: 4,  title: 'El ISP',                            framing: 'Quién te enchufa a la red.' },
   { id: 'ip',        url: '/ip',         position: 5,  title: 'IP: la dirección',                  framing: 'Todo ordenador tiene un número.' },
   { id: 'dns',       url: '/dns',        position: 6,  title: 'DNS: la agenda',                    framing: 'Nadie marca números de memoria.' },
-  { id: 'hosting',   url: '/hosting',    position: 7,  title: 'Hosting vs dominio vs DNS',         framing: '¿Por qué pago dos cosas?' },
+  { id: 'hosting',   url: '/hosting',    position: 7,  title: 'Hosting vs dominio vs DNS',         framing: 'Tres piezas, no una.' },
   { id: 'checklist', url: '/checklist',  position: 8,  title: 'Montar tu web',                     framing: 'Tres alquileres, una agenda.' },
   { id: 'viaje',     url: '/viaje',      position: 9,  title: 'El viaje de una petición',          framing: 'Lo que pasa al pulsar Enter.' },
   { id: 'anatomia',  url: '/anatomia',   position: 10, title: 'Anatomía',                          framing: 'Petición y respuesta, por dentro.' },
