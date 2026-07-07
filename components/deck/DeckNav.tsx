@@ -35,7 +35,8 @@ export function DeckNav() {
 
     const onWheel = (e: WheelEvent) => {
       const target = e.target as HTMLElement;
-      if (target.closest('[data-scrollable="true"]')) return;
+      const scrollable = target.closest<HTMLElement>('[data-scrollable="true"]');
+      if (scrollable && scrollable.scrollHeight > scrollable.clientHeight) return;
 
       const now = Date.now();
       if (now - lastWheelAt.current < WHEEL_THROTTLE_MS) return;
