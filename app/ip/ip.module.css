@@ -18,3 +18,72 @@
   font-size: var(--fs-caption);
   color: var(--color-text-muted);
 }
+
+.tracePanel {
+  display: flex;
+  justify-content: center;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-6);
+  margin-top: var(--space-6);
+  max-height: min(26vh, 190px);
+  overflow: hidden;
+}
+
+.trace {
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  max-height: min(24vh, 160px);
+}
+
+.hopLine {
+  stroke: var(--color-border);
+  stroke-width: 1.5;
+}
+
+.node {
+  fill: var(--color-bg);
+  stroke: var(--color-border);
+  stroke-width: 1.5;
+}
+
+.nodeAccent {
+  stroke: var(--color-accent);
+}
+
+.nodeLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: var(--tracking-uppercase);
+  fill: var(--color-text-muted);
+  text-transform: uppercase;
+}
+
+.nodeIp {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  fill: var(--color-text);
+}
+
+.nodeIpAccent {
+  fill: var(--color-accent);
+  font-weight: 700;
+}
+
+.traveler {
+  fill: var(--color-accent);
+  offset-path: path('M60,75 L270,75 L480,75 L690,75 L900,75');
+  offset-rotate: 0deg;
+  animation: travel 3.6s linear infinite;
+}
+
+@keyframes travel {
+  0%   { offset-distance: 0%;   opacity: 0; }
+  6%   { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { offset-distance: 100%; opacity: 0; }
+}
+
+/* Sin bloque reduced-motion a propósito: el Chrome de la presentadora lo reporta mal — ver STATE.md (caveat Chai) */
