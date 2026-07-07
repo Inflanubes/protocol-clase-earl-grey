@@ -2,24 +2,52 @@
   position: fixed;
   inset: 0;
   z-index: -1;
-  background:
-    radial-gradient(ellipse at center, var(--color-surface) 0%, var(--color-bg) 70%);
+  background: var(--color-bg-deep);
   overflow: hidden;
   pointer-events: none;
 }
 
-.lines {
+/* VARIANTE C — la red: glow de máquina + constelación de nodos naranjas conectados. */
+.glow {
   position: absolute;
-  inset: -50%;
-  width: 200%;
-  height: 200%;
-  opacity: 0.12;
-  animation: drift 80s linear infinite;
+  left: 50%;
+  bottom: -42vh;
+  width: 130vw;
+  height: 80vh;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse at center, var(--glow-accent) 0%, transparent 62%);
+  animation: breathe 9s ease-in-out infinite;
 }
 
-@keyframes drift {
-  from { transform: translate(0, 0); }
-  to   { transform: translate(-25%, -25%); }
+@keyframes breathe {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1.25; }
+}
+
+.net {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.5;
+}
+
+.net line {
+  stroke: rgba(234, 90, 31, 0.14);
+  stroke-width: 1;
+}
+
+.net circle {
+  fill: rgba(234, 90, 31, 0.5);
+  animation: pulse 6s ease-in-out infinite;
+}
+
+.net circle:nth-of-type(2n) { animation-delay: 2s; fill: rgba(240, 235, 226, 0.35); }
+.net circle:nth-of-type(3n) { animation-delay: 4s; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
 }
 
 .tint {
@@ -30,7 +58,6 @@
   transition: background 500ms ease, opacity 500ms ease;
 }
 
-/* Tintes por slide retirados (ids de Chai). Si el deck Earl Grey quiere tintes por acto, añadirlos aquí. */
 .tint[data-slide="cierre"] { background: transparent; }
 
 /* Sin bloque reduced-motion a propósito: el Chrome de la presentadora lo reporta mal — ver STATE.md (caveat Chai) */
