@@ -1,0 +1,59 @@
+.board {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.row {
+  font-family: var(--font-mono);
+  font-size: var(--fs-code);
+  color: var(--color-text);
+  white-space: pre;
+  opacity: 0;
+  animation: rowIn 400ms ease-out forwards;
+}
+
+.row:nth-child(1) { animation-delay: 0ms; }
+.row:nth-child(2) { animation-delay: 80ms; }
+.row:nth-child(3) { animation-delay: 160ms; }
+.row:nth-child(4) { animation-delay: 240ms; }
+.row:nth-child(5) { animation-delay: 320ms; }
+.row:nth-child(6) { animation-delay: 400ms; }
+.row:nth-child(7) { animation-delay: 480ms; }
+.row:nth-child(8) { animation-delay: 560ms; }
+
+.ok {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.camino {
+  color: var(--color-text-muted);
+}
+
+@keyframes rowIn {
+  to { opacity: 1; }
+}
+
+.finalPunch {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  text-align: center;
+}
+
+.accent {
+  color: var(--color-accent);
+}
+
+@media (max-width: 600px) {
+  .board { padding: var(--space-3); }
+}
+
+/* Sin bloque reduced-motion a propósito: el Chrome de la presentadora lo reporta mal — ver STATE.md (caveat Chai) */
