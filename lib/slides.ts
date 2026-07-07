@@ -32,7 +32,7 @@ export const SLIDES: readonly Slide[] = [
   { id: 'curl',      url: '/curl',       position: 17, title: 'Ejercicio 3 — Anatomía del curl',   framing: 'Tu primera CLI, pieza a pieza.' },
   { id: 'romper',    url: '/romper',     position: 18, title: 'Ejercicio 4 — Romper a propósito',  framing: 'Aquí los errores puntúan.' },
   { id: 'reveal',    url: '/reveal',     position: 19, title: 'El reveal',                         framing: 'Lo que os está puntuando ahora mismo.' },
-  { id: 'ia',        url: '/ia',         position: 20, title: 'La IA es un endpoint',              framing: 'Cambia la dirección y poco más.' },
+  { id: 'ia',        url: '/ia',         position: 20, title: 'La IA es un endpoint',              framing: 'La magia, desmontada.' },
   { id: 'agentes',   url: '/agentes',    position: 21, title: 'MCP + Agente',                      framing: 'El jefe final.' },
   { id: 'cierre',    url: '/cierre',     position: 22, title: 'Cierre',                            framing: '' },
 ] as const;
