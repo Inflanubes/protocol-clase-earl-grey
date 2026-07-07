@@ -1,0 +1,50 @@
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.wordmark {
+  font-family: var(--font-mono);
+  font-size: clamp(3.5rem, 14vw, 8rem);
+  font-weight: 700;
+  letter-spacing: var(--tracking-tight);
+  line-height: 1;
+  color: var(--color-text);
+  animation:
+    wordmarkEnter 900ms ease-out both,
+    wordmarkGlow 2400ms ease-in-out 900ms infinite;
+}
+
+.pipe {
+  color: var(--color-accent);
+}
+
+.subtitle {
+  font-family: var(--font-body);
+  font-size: var(--fs-body-lg);
+  color: var(--color-text-muted);
+}
+
+.bottomNote {
+  margin-top: var(--space-8);
+}
+
+@keyframes wordmarkEnter {
+  from { opacity: 0; transform: scale(1.4); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes wordmarkGlow {
+  0%, 100% { text-shadow: 0 0 0 var(--glow-accent); }
+  50%      { text-shadow: 0 0 40px var(--glow-accent); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wordmark {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}

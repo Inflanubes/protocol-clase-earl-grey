@@ -1,0 +1,20 @@
+.numberGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.number {
+  font-family: var(--font-mono);
+  font-size: clamp(2.5rem, 7vw, var(--fs-display));
+  font-weight: 700;
+  letter-spacing: var(--tracking-tight);
+  color: var(--color-text);
+  line-height: 1;
+}
+
+.caption {
+  font-family: var(--font-mono);
+  font-size: var(--fs-caption);
+  color: var(--color-text-muted);
+}
